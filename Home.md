@@ -13,5 +13,6 @@ Bash Scripting: http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-3.html;
 
 Books:
 
+Machine Learning Probabilistic Perspective - Kevin Murphy
 
 Technical Mathematics with Calculus

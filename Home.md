@@ -9,7 +9,7 @@ Bit Twiddling: https://graphics.stanford.edu/~seander/bithacks.html#IntegerLog
 Bash Scripting: http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-3.html; 
         https://developer.apple.com/library/mac/documentation/OpenSource/Conceptual/ShellScripting/shell_scripts/shell_scripts.html
 
-
+Vim: http://www.openvim.com/sandbox.html; http://vim-adventures.com/,
 
 Books:
 

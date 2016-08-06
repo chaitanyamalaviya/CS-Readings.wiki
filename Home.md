@@ -11,6 +11,8 @@ Bash Scripting: http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-3.html;
 
 Vim: http://www.openvim.com/sandbox.html; http://vim-adventures.com/,
 
+What is Code? (Paul Ford): http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/
+
 Books:
 
 Machine Learning Probabilistic Perspective - Kevin Murphy

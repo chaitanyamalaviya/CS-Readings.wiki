@@ -18,3 +18,7 @@ Books:
 Machine Learning Probabilistic Perspective - Kevin Murphy
 
 Technical Mathematics with Calculus
+
+Great CMU Courses:
+
+- Convex Optimization: http://www.stat.cmu.edu/~ryantibs/convexopt-F13/
